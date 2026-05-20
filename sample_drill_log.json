@@ -1,0 +1,36 @@
+{
+  "drill_name": "2025年武隆区S203山体滑坡应急演练",
+  "drill_date": "2025-05-20",
+  "disaster_type": "landslide",
+  "events": [
+    {"time": "08:15:22", "event": "灾害发生", "type": "disaster_occur"},
+    {"time": "08:30:10", "event": "监测预警触发", "type": "warning_trigger"},
+    {"time": "08:43:07", "event": "首次信息报送", "type": "first_report"},
+    {"time": "08:51:33", "event": "预警信息发布", "type": "warning_publish"},
+    {"time": "09:05:18", "event": "应急队伍出发", "type": "team_dispatch"},
+    {"time": "09:40:25", "event": "队伍抵达现场", "type": "team_arrival"},
+    {"time": "09:55:00", "event": "交通管制启动", "type": "traffic_control"},
+    {"time": "10:12:47", "event": "资源调拨完成", "type": "resource_ready"},
+    {"time": "10:30:15", "event": "作业区布设完成", "type": "work_zone_setup"},
+    {"time": "11:45:22", "event": "半幅道路抢通", "type": "half_road_clear"},
+    {"time": "14:20:00", "event": "演练结束", "type": "drill_end"}
+  ],
+  "metrics": {
+    "first_report_time_min": 28,
+    "warning_publish_time_min": 17,
+    "warning_channels": 4,
+    "team_arrival_time_min": 35,
+    "half_road_clear_time_min": 125,
+    "resource_dispatch_time_min": 90,
+    "equipment_intact_rate": 95,
+    "material_reserve_ratio": 1.2,
+    "electronic_tag_rate": 100,
+    "work_zone_compliance": 86,
+    "traffic_control_time_min": 12,
+    "safety_training_pass_rate": 96,
+    "emergency_communication_rate": 97,
+    "archive_completeness": 100,
+    "improvement_closure_rate": 95,
+    "drill_record_timeliness": 98
+  }
+}
